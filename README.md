@@ -1,4 +1,4 @@
-# Thẻ thành viên quán cà phê
+# Thẻ thành viên quán bánh mì
 
 ## Mô tả bài toán
 Mục tiêu: tính tiền hóa đơn sau giảm giá theo hạng thẻ.
